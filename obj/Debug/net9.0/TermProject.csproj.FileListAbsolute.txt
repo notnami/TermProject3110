@@ -206,7 +206,6 @@ C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\compressed\yfc
 C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\compressed\ffa03mkqmv-4s8hnpixho.gz
 C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\compressed\aik0ptbjvl-61n19gt1b8.gz
 C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\compressed\9ae45y1uzg-eo4znxgrws.gz
-C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\compressed\c0q6wiqm7g-ojfa3r97er.gz
 C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\compressed\rn0af3dne8-fsb9tvafvs.gz
 C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\compressed\45kzdpnc6a-xtxxf3hu2r.gz
 C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\compressed\6blxt1rmsz-bqjiyaj88i.gz
@@ -281,3 +280,5 @@ C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\TermProject.pd
 C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\TermProject.genruntimeconfig.cache
 C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\ref\TermProject.dll
 C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\compressed\e39rpzprzm-ibcbkbv2ax.gz
+C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\TermProject.sourcelink.json
+C:\Users\GATESN1\Downloads\CSCI 3110\TermProject\obj\Debug\net9.0\compressed\c0q6wiqm7g-36mtkmsgz8.gz
