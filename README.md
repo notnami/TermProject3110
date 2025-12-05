@@ -121,3 +121,11 @@ If you want to contribute:
 3. Commit your changes.  
 4. Push the branch and submit a pull request.
 
+
+# AI Disclosure
+
+During this assignment I used Google AI, to help me better understand certain packages that I was installing to be used in my projects.
+I also used chatgpt for two main reasons, one was when I ran into trouble with my project taking long times to load and I wanted to figure out why. Turns out I had installed some very large packages that my program was not using which was increasing load times and I also had two “termproject.db” in my project.
+This helped me to get my project finally running, I also used it to help me with any potential spelling errors and formatting of my ReadMe.md doc.  
+
+
