@@ -1,0 +1,47 @@
+@model TermProject.Models.Snack
+@{
+    ViewData["Title"] = "Edit Snack";
+    var allergens = ViewData["Allergens"] as List<TermProject.Models.Allergen>;
+    var selected = Model.SnackAllergens?.Select(sa => sa.AllergenId).ToList() ?? new List<int>();
+}
+<h1>Edit Snack</h1>
+
+<form asp-action="Edit" method="post" class="needs-validation" novalidate>
+    <input type="hidden" asp-for="Id" />
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label"></label>
+        <input asp-for="Name" class="form-control" required />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="ImageUrl" class="form-label"></label>
+        <input asp-for="ImageUrl" class="form-control" />
+        <span asp-validation-for="ImageUrl" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Ingredients" class="form-label"></label>
+        <textarea asp-for="Ingredients" class="form-control"></textarea>
+        <span asp-validation-for="Ingredients" class="text-danger"></span>
+    </div>
+
+    <fieldset class="mb-3">
+        <legend>Allergens</legend>
+        @foreach (var a in allergens)
+        {
+            var checkedAttr = selected.Contains(a.Id) ? "checked" : "";
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" name="selectedAllergens" value="@a.Id" id="alg_@a.Id" @checkedAttr />
+                <label class="form-check-label" for="alg_@a.Id">@a.Name</label>
+            </div>
+        }
+    </fieldset>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a asp-action="Index" class="btn btn-link">Cancel</a>
+</form>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

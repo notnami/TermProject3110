@@ -1,0 +1,15 @@
+@model TermProject.Models.Snack
+@{
+    ViewData["Title"] = Model.Name;
+}
+<h1>@Model.Name</h1>
+
+<img src="@Model.ImageUrl" alt="@Model.Name" class="responsive mb-3" />
+
+<p><strong>Ingredients:</strong> @Model.Ingredients</p>
+<p><strong>Allergens:</strong> @(Model.SnackAllergens != null ? string.Join(", ", Model.SnackAllergens.Select(sa=>sa.Allergen.Name)) : "None")</p>
+
+<div>
+    <button class="btn btn-success" onclick="saveFavorite(@Model.Id)">Save to favorites</button>
+    <a asp-action="Index" class="btn btn-outline-secondary">Back</a>
+</div>
